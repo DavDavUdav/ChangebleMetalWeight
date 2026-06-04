@@ -1,0 +1,39 @@
+Sandbox_RU = {
+    Sandbox_UdavToolsMI = "Настройки веса металлических объектов",
+	
+    Sandbox_UdavTools_WeightSheetMetal = "Вес металлической пластины.",
+    Sandbox_UdavTools_WeightSheetMetal_tooltip = "Вес, который будет иметь металлическа¤ пластина(по умолчанию в игре 1,5)",
+	
+	Sandbox_UdavTools_WeightSmallSheetMetal = "Вес маленькой металлической пластины.",
+    Sandbox_UdavTools_WeightSmallSheetMetal_tooltip = "Вес, который будет иметь маленька¤ металлическа¤ пластина(по умолчанию в игре 0,4)",
+	
+	Sandbox_UdavTools_WeightMetalDrum = "Вес металлической бочки.",
+    Sandbox_UdavTools_WeightMetalDrum_tooltip = "Вес, который будет иметь металлическа¤ бочка(по умолчанию в игре 2)",
+	
+	Sandbox_UdavTools_WeightMetalPipe = "Вес металлической трубы.",
+    Sandbox_UdavTools_WeightMetalPipe_tooltip = "Вес, который будет иметь металлическа¤ труба(по умолчанию в игре 1.5)",
+	
+	Sandbox_UdavTools_WeightMetalBar = "Вес металлического прута.",
+    Sandbox_UdavTools_WeightMetalBar_tooltip = "Вес, который будет иметь металлический прут(по умолчанию в игре 1.5)",
+	
+	Sandbox_UdavTools_WeightScrapMetal = "Вес металлолома.",
+    Sandbox_UdavTools_WeightScrapMetal_tooltip = "Вес, который будет иметь металлолом(по умолчанию в игре 0.1)",
+	
+	Sandbox_UdavTools_WeightUnusableMetal = "Вес непригодного металла .",
+    Sandbox_UdavTools_WeightUnusableMetal_tooltip = "Вес, который будет иметь непригодный металл(по умолчанию в игре 1.0)",
+	
+	Sandbox_UdavTools_WeightWeldingRods = "Вес присадочных прутков",
+    Sandbox_UdavTools_WeightWeldingRods_tooltip = "Вес, который будут иметь присадочные прутки. (Default: 1.5)",
+
+	Sandbox_UdavTools_WeightIronIngot = "Вес железа",
+    Sandbox_UdavTools_WeightIronIngot_tooltip = "Вес, который будет иметь железо. (Default: 5)",
+
+	Sandbox_UdavTools_WeightLeadPipe = "Вес свинцовой трубы",
+    Sandbox_UdavTools_WeightLeadPipe_tooltip = "Вес, который будет иметь свинцовая труба. (Default: 1.5)",
+    
+    Sandbox_UdavTools_WeightBarbedWire = "Вес колючей проволоки",
+    Sandbox_UdavTools_WeightBarbedWire_tooltip = "Вес, который будет иметь колючая проволока. (Default: 1)",
+    
+    Sandbox_UdavTools_WeightWire = "Вес проволоки",
+    Sandbox_UdavTools_WeightWire_tooltip = "Вес, который будет иметь проволока. (Default: 0.2)",
+}

@@ -1,0 +1,120 @@
+VERSION = 1,
+
+option UdavTools.WeightSheetMetal
+{
+    type = double,
+    default = 1.5,
+    min = 0.1,
+    max = 3,
+    page = UdavToolsMI,
+    translation = UdavTools_WeightSheetMetal,
+}
+
+option UdavTools.WeightSmallSheetMetal
+{
+    type = double,
+    default = 0.4,
+    min = 0.1,
+    max = 1,
+    page = UdavToolsMI,
+    translation = UdavTools_WeightSmallSheetMetal,
+}
+
+option UdavTools.WeightMetalDrum
+{
+    type = double,
+    default = 2.0,
+    min = 0.1,
+    max = 6,
+    page = UdavToolsMI,
+    translation = UdavTools_WeightMetalDrum,
+}
+
+option UdavTools.WeightMetalPipe
+{
+    type = double,
+    default = 1.5,
+    min = 0.1,
+    max = 3,
+    page = UdavToolsMI,
+    translation = UdavTools_WeightMetalPipe,
+}
+
+option UdavTools.WeightMetalBar
+{
+    type = double,
+    default = 1.5,
+    min = 0.1,
+    max = 3,
+    page = UdavToolsMI,
+    translation = UdavTools_WeightMetalBar,
+}
+
+option UdavTools.WeightScrapMetal
+{
+    type = double,
+    default = 0.1,
+    min = 0.01,
+    max = 1,
+    page = UdavToolsMI,
+    translation = UdavTools_WeightScrapMetal,
+}
+
+option UdavTools.WeightUnusableMetal
+{
+    type = double,
+    default = 1,
+    min = 0.1,
+    max = 2,
+    page = UdavToolsMI,
+    translation = UdavTools_WeightUnusableMetal,
+}
+
+option UdavTools.WeightWeldingRods
+{
+    type = double,
+    default = 1.5,
+    min = 0.1,
+    max = 3,
+    page = UdavToolsMI,
+    translation = UdavTools_WeightWeldingRods,
+}
+
+option UdavTools.WeightIronIngot
+{
+    type = double,
+    default = 5,
+    min = 0.1,
+    max = 10,
+    page = UdavToolsMI,
+    translation = UdavTools_WeightIronIngot,
+}
+
+option UdavTools.WeightLeadPipe
+{
+    type = double,
+    default = 1.5,
+    min = 0.1,
+    max = 3,
+    page = UdavToolsMI,
+    translation = UdavTools_WeightLeadPipe,
+}
+
+option UdavTools.WeightBarbedWire
+{
+    type = double,
+    default = 1,
+    min = 0.1,
+    max = 2,
+    page = UdavToolsMI,
+    translation = UdavTools_WeightBarbedWire,
+}
+option UdavTools.WeightWire
+{
+    type = double,
+    default = 0.2,
+    min = 0.1,
+    max = 0.5,
+    page = UdavToolsMI,
+    translation = UdavTools_WeightWire,
+}

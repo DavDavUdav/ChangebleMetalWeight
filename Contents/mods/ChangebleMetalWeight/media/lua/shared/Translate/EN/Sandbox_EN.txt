@@ -1,0 +1,39 @@
+Sandbox_EN = {
+    Sandbox_UdavToolsMI = "weight of metal objects",
+	
+    Sandbox_UdavTools_WeightSheetMetal = "Sheet Metal Weight",
+    Sandbox_UdavTools_WeightSheetMetal_tooltip = "Sets the weight of Sheet Metal. (Default: 1.5)",
+
+    Sandbox_UdavTools_WeightSmallSheetMetal = "Small Sheet Metal Weight",
+    Sandbox_UdavTools_WeightSmallSheetMetal_tooltip = "Sets the weight of Small Sheet Metal. (Default: 0.4)",
+
+    Sandbox_UdavTools_WeightMetalDrum = "Metal Drum Weight",
+    Sandbox_UdavTools_WeightMetalDrum_tooltip = "Sets the weight of Metal Drum. (Default: 2.0)",
+
+    Sandbox_UdavTools_WeightMetalPipe = "Metal Pipe Weight",
+    Sandbox_UdavTools_WeightMetalPipe_tooltip = "Sets the weight of Metal Pipe. (Default: 1.5)",
+
+    Sandbox_UdavTools_WeightMetalBar = "Metal Bar Weight",
+    Sandbox_UdavTools_WeightMetalBar_tooltip = "Sets the weight of Metal Bar. (Default: 1.5)",
+
+    Sandbox_UdavTools_WeightScrapMetal = "Scrap Metal Weight",
+    Sandbox_UdavTools_WeightScrapMetal_tooltip = "Sets the weight of Scrap Metal. (Default: 0.1)",
+
+    Sandbox_UdavTools_WeightUnusableMetal = "Unusable Metal Weight",
+    Sandbox_UdavTools_WeightUnusableMetal_tooltip = "Sets the weight of Unusable Metal. (Default: 1.0)",
+    
+    Sandbox_UdavTools_WeightWeldingRods = "Welding Rods Weight",
+    Sandbox_UdavTools_WeightWeldingRods_tooltip = "Sets the weight of Welding Rods. (Default: 1.5)",
+    
+    Sandbox_UdavTools_WeightIronIngot = "Iron Ingot Weight",
+    Sandbox_UdavTools_WeightIronIngot_tooltip = "Sets the weight of Iron Ingot. (Default: 5)",
+    
+    Sandbox_UdavTools_WeightLeadPipe = "Lead Pipe Weight",
+    Sandbox_UdavTools_WeightLeadPipe_tooltip = "Sets the weight of Lead Pipe. (Default: 1.5)",
+    
+    Sandbox_UdavTools_WeightBarbedWire = "Barbed Wire Weight",
+    Sandbox_UdavTools_WeightBarbedWire_tooltip = "Sets the weight of Barbed Wire. (Default: 1)",
+    
+    Sandbox_UdavTools_WeightWire = "Wire Weight",
+    Sandbox_UdavTools_WeightWire_tooltip = "Sets the weight of Wire. (Default: 0.2)",
+}
